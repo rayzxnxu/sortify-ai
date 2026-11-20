@@ -1,0 +1,12 @@
+{
+  "labels": [
+    "anorganik",
+    "kertas",
+    "organik"
+  ],
+  "C_terbaik": 1,
+  "val_macro_f1": 0.7327673736462094,
+  "test_accuracy": 0.745679012345679,
+  "test_macro_f1": 0.74653371320038,
+  "waktu_prediksi_ms_per_gambar_kasar": 0.17192864197343705
+}

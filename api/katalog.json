@@ -1,0 +1,23 @@
+{
+  "organik": {
+    "nama": "Sampah Organik",
+    "definisi": "Sampah yang berasal dari bahan hayati dan dapat terurai secara biologis.",
+    "contoh": ["sisa makanan", "kulit buah", "sisa sayur", "daun"],
+    "cara_memilah": "Pisahkan dari sampah kering dan tempatkan di wadah tersendiri agar bisa dikomposkan.",
+    "tips": "Jangan dicampur dengan plastik atau kertas supaya sampah lain tidak ikut basah dan kotor."
+  },
+  "anorganik": {
+    "nama": "Sampah Anorganik",
+    "definisi": "Sampah berbahan nonhayati yang tidak termasuk kelompok organik, seperti plastik dan logam.",
+    "contoh": ["botol plastik", "kantong plastik", "kaleng", "botol kaca"],
+    "cara_memilah": "Kosongkan dan bilas isinya bila memungkinkan, lalu kumpulkan terpisah dari sampah organik dan kertas.",
+    "tips": "Bungkus atau beri tanda pada pecahan kaca agar aman bagi petugas."
+  },
+  "kertas": {
+    "nama": "Daur Ulang / Kertas",
+    "definisi": "Objek berbahan kertas atau karton yang dipisahkan sebagai kelas edukasi tersendiri.",
+    "contoh": ["kardus", "koran", "kertas bekas", "kemasan karton"],
+    "cara_memilah": "Kumpulkan dalam kondisi kering dan bersih, dan ratakan kardus supaya hemat tempat.",
+    "tips": "Kertas yang basah atau berminyak sulit didaur ulang, jadi jauhkan dari sisa makanan."
+  }
+}

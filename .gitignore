@@ -1,0 +1,26 @@
+# Environment & rahasia
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Bobot model (bagikan lewat Drive / GitHub Release)
+*.pt
+*.pkl
