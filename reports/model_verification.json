@@ -1,0 +1,176 @@
+{
+  "waktu": "2026-11-26T18:01:38",
+  "checks": {
+    "cnn_aktif (models/cnn/cnn.pt)": {
+      "status": "PASS",
+      "arsitektur_di_checkpoint": "mobilenet_v2",
+      "kunci_checkpoint": [
+        "arsitektur",
+        "labels",
+        "state_dict",
+        "ukuran"
+      ],
+      "labels": [
+        "anorganik",
+        "kertas",
+        "organik"
+      ],
+      "ukuran_input": 224,
+      "jumlah_parameter": 2227715,
+      "bentuk_output_dummy": [
+        1,
+        3
+      ],
+      "jumlah_softmax_dummy": 1.0,
+      "waktu_forward_dummy_cpu_ms_sekali_jalan": 79.61,
+      "label_cocok_katalog": true
+    },
+    "cnn_lama (models/cnn/cnn_lama.pt)": {
+      "status": "PASS",
+      "arsitektur_di_checkpoint": "(tidak ada -> CNN kustom)",
+      "kunci_checkpoint": [
+        "labels",
+        "state_dict",
+        "ukuran"
+      ],
+      "labels": [
+        "anorganik",
+        "kertas",
+        "organik"
+      ],
+      "ukuran_input": 128,
+      "jumlah_parameter": 94083,
+      "bentuk_output_dummy": [
+        1,
+        3
+      ],
+      "jumlah_softmax_dummy": 1.0,
+      "waktu_forward_dummy_cpu_ms_sekali_jalan": 10.02,
+      "label_cocok_katalog": true
+    },
+    "svm (models/svm/svm.pkl)": {
+      "status": "PASS",
+      "kunci_checkpoint": [
+        "labels",
+        "model",
+        "ukuran"
+      ],
+      "labels": [
+        "anorganik",
+        "kertas",
+        "organik"
+      ],
+      "ukuran_input": 64,
+      "langkah_pipeline": [
+        "StandardScaler",
+        "PCA",
+        "SVC"
+      ],
+      "parameter_svc": {
+        "C": "1",
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "kernel": "rbf",
+        "probability": "deprecated"
+      },
+      "pca_n_components": 150,
+      "prediksi_dummy_indeks": 0,
+      "prediksi_dummy_label": "anorganik",
+      "label_cocok_katalog": true
+    },
+    "katalog (api/katalog.json)": {
+      "status": "PASS",
+      "kunci_kategori": [
+        "organik",
+        "anorganik",
+        "kertas"
+      ],
+      "kunci_lengkap": true
+    }
+  },
+  "lingkungan": {
+    "python": "3.11.0",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "cuda_tersedia": true
+  },
+  "file_model": [
+    {
+      "path": "models/cnn/classification_report.json",
+      "ukuran_byte": 805,
+      "ukuran_mb": 0.0,
+      "sha256": null
+    },
+    {
+      "path": "models/cnn/cnn.pt",
+      "ukuran_byte": 9124614,
+      "ukuran_mb": 8.7,
+      "sha256": "3ba2b18567093b39c465ee4ea6e6622672f19e2b0024de5b6cc229503a233d78"
+    },
+    {
+      "path": "models/cnn/cnn_lama.pt",
+      "ukuran_byte": 384805,
+      "ukuran_mb": 0.37,
+      "sha256": "81cc7a7b099aec142c1ffd7d410587941b243162dc99f535f1a9e275f0e1904b"
+    },
+    {
+      "path": "models/cnn/confusion.png",
+      "ukuran_byte": 32345,
+      "ukuran_mb": 0.03,
+      "sha256": null
+    },
+    {
+      "path": "models/cnn/confusion_mobilenet.png",
+      "ukuran_byte": 35943,
+      "ukuran_mb": 0.03,
+      "sha256": null
+    },
+    {
+      "path": "models/cnn/curves.png",
+      "ukuran_byte": 72599,
+      "ukuran_mb": 0.07,
+      "sha256": null
+    },
+    {
+      "path": "models/cnn/history.csv",
+      "ukuran_byte": 1246,
+      "ukuran_mb": 0.0,
+      "sha256": null
+    },
+    {
+      "path": "models/cnn/metrics.json",
+      "ukuran_byte": 273,
+      "ukuran_mb": 0.0,
+      "sha256": null
+    },
+    {
+      "path": "models/svm/classification_report.json",
+      "ukuran_byte": 781,
+      "ukuran_mb": 0.0,
+      "sha256": null
+    },
+    {
+      "path": "models/svm/confusion.png",
+      "ukuran_byte": 35111,
+      "ukuran_mb": 0.03,
+      "sha256": null
+    },
+    {
+      "path": "models/svm/metrics.json",
+      "ukuran_byte": 269,
+      "ukuran_mb": 0.0,
+      "sha256": null
+    },
+    {
+      "path": "models/svm/svm.pkl",
+      "ukuran_byte": 9476765,
+      "ukuran_mb": 9.04,
+      "sha256": "cb64835310d392b4ce364177bf03c9d947446ce6bf9828585c04a23424fd07eb"
+    }
+  ],
+  "ringkasan": {
+    "semua_lulus": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "waktu_eksekusi": "2026-11-26T18:07:24",
+  "model": "models/cnn/cnn.pt (mobilenet_v2)",
+  "sumber_split": "src/train_mobilenet.py::kumpulkan_data, seed=42, rasio 80/10/10, dataset=D:\\proyek\\dataset",
+  "split": {
+    "train": 5256,
+    "val": 656,
+    "test": 659,
+    "deterministik_2x_jalan": true,
+    "test_tidak_overlap_path": true,
+    "test_duplikat_persis_dengan_train_val": 5
+  },
+  "labels": [
+    "anorganik",
+    "kertas",
+    "organik"
+  ],
+  "accuracy": 0.9742033383915023,
+  "macro_f1": 0.9707817565102713,
+  "classification_report": {
+    "anorganik": {
+      "precision": 0.9834710743801653,
+      "recall": 0.9780821917808219,
+      "f1-score": 0.9807692307692307,
+      "support": 365.0
+    },
+    "kertas": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9692307692307692,
+      "f1-score": 0.9667519181585678,
+      "support": 195.0
+    },
+    "organik": {
+      "precision": 0.96,
+      "recall": 0.9696969696969697,
+      "f1-score": 0.964824120603015,
+      "support": 99.0
+    },
+    "accuracy": 0.9742033383915023,
+    "macro avg": {
+      "precision": 0.9692522628886265,
+      "recall": 0.9723366435695203,
+      "f1-score": 0.9707817565102713,
+      "support": 659.0
+    },
+    "weighted avg": {
+      "precision": 0.9742680674271238,
+      "recall": 0.9742033383915023,
+      "f1-score": 0.9742260716409537,
+      "support": 659.0
+    }
+  },
+  "confusion_matrix": {
+    "urutan_label": [
+      "anorganik",
+      "kertas",
+      "organik"
+    ],
+    "baris": "aktual",
+    "kolom": "prediksi",
+    "nilai": [
+      [
+        357,
+        5,
+        3
+      ],
+      [
+        5,
+        189,
+        1
+      ],
+      [
+        1,
+        2,
+        96
+      ]
+    ]
+  },
+  "waktu_inferensi": {
+    "perangkat_utama": "cuda (NVIDIA GeForce RTX 3050 Laptop GPU)",
+    "n_gambar": 659,
+    "forward_ms_rata2": 10.99783930201487,
+    "forward_ms_median": 10.127300000021933,
+    "forward_ms_p95": 15.939189997516225,
+    "praproses_ms_rata2_cpu": 13.087997723774931,
+    "ujung_ke_ujung_ms_rata2": 24.0858370257898,
+    "catatan": "batch=1, warm-up 10x, praproses = buka file + EXIF + RGB + Resize256/CenterCrop224/Normalize",
+    "cpu": {
+      "n_gambar": 200,
+      "forward_ms_rata2": 21.540861999965273,
+      "forward_ms_median": 20.269950000511017,
+      "forward_ms_p95": 26.719419999426457,
+      "jumlah_thread_torch": 8
+    }
+  }
+}
