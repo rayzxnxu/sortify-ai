@@ -1,5 +1,5 @@
 {
-  "waktu": "2026-11-26T18:01:38",
+  "waktu": "2026-11-26T20:10:38",
   "checks": {
     "cnn_aktif (models/cnn/cnn.pt)": {
       "status": "PASS",
@@ -22,7 +22,7 @@
         3
       ],
       "jumlah_softmax_dummy": 1.0,
-      "waktu_forward_dummy_cpu_ms_sekali_jalan": 79.61,
+      "waktu_forward_dummy_cpu_ms_sekali_jalan": 103.2,
       "label_cocok_katalog": true
     },
     "cnn_lama (models/cnn/cnn_lama.pt)": {
@@ -45,7 +45,7 @@
         3
       ],
       "jumlah_softmax_dummy": 1.0,
-      "waktu_forward_dummy_cpu_ms_sekali_jalan": 10.02,
+      "waktu_forward_dummy_cpu_ms_sekali_jalan": 11.03,
       "label_cocok_katalog": true
     },
     "svm (models/svm/svm.pkl)": {
