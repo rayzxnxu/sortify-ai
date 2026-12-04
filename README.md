@@ -365,15 +365,22 @@ curl -X POST "[http://127.0.0.1:8000/klasifikasi?model=svm](http://127.0.0.1:800
 
 ## 👥 Tim Pengembang Sortify
 
-| Nama               | Peran                                                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Sri Wahyuni**    | AI Engineer (Persiapan dataset, preprocessing, pelatihan CNN, implementasi SVM, integrasi LLM, evaluasi model, dan API FastAPI)                                        |
-| **Dika Saputri**   | Blockchain & IPFS Developer (Pengembangan smart contract ERC-1155, kontrol akses, aturan kuota, integrasi IPFS, automated testing, deployment, dan pencatatan gas fee) |
-| **Dinda Triamita** | Frontend & Web3 Developer (Struktur repository, pengembangan frontend, integrasi API AI, koneksi MetaMask, Ethers.js, galeri kartu, dan riwayat transaksi)             |
-| **Dela Saputri**   | UI/UX Designer & Dokumentasi (Perancangan user flow, wireframe, desain Figma, pengujian usability, dokumentasi, laporan, slide presentasi, dan video demonstrasi)      |
+| Nama | Peran | Tanggung Jawab |
+| --- | --- | --- |
+| **Dinda Triamita**<br>(246651028) | Lead AI Engineer, Backend API & Integrasi Frontend Web3 | Kurasi dataset Kaggle (8 sub-kelas menjadi 3 kelas target, 6.571 citra), split bebas kebocoran data (70/15/15 baseline & 80/10/10 produksi), pelatihan & evaluasi MobileNetV2, CNN Kustom, dan SVM, REST API FastAPI (validasi 5 MB, koreksi EXIF, ambang 0.6, grounded prompting Gemini LLM + fallback), antarmuka dasar Frontend Web3 (`sortify-frontend`), serta koordinasi owner/multi-kurator dan saldo gas SepoliaETH |
+| **Dika Saputri**<br>(246651013) | Smart Contract ERC-1155, Blockchain Testing & IPFS Engineer | Implementasi `SortifyCards.sol` (ERC-1155 & Ownable), kontrol akses multi-kurator, kuota write-once 100 token/kartu, pola keamanan CEI pada `mintCard`, automated testing & code coverage Hardhat (12 skenario, 95,65%), pinning aset & metadata JSON ke Pinata IPFS, deployment & inisialisasi Sepolia, serta ekspor ABI ke frontend |
+| **Dela Saputri**<br>(246651016) | UI/UX Flow Designer, Kurasi Materi & Dokumentasi Laporan | Perancangan diagram arsitektur sistem dan User Flow, kurasi materi edukasi sampah (`api/katalog.json`) serta aset visual 3 kartu edukasi, penyusunan & penyelarasan Proposal dan Laporan Akhir Proyek Terpadu, slide presentasi, dan perapian arsip pengumpulan proyek |
+| **Sri Wahyuni**<br>(246651011) | Quality Assurance, Kurator Testnet, Usability Testing & Video Demo | Instalasi mandiri & pengujian fungsional end-to-end lokal (`localhost:5173`), peran akun kurator kedua on-chain di Sepolia, pengujian 6 skenario alur terpadu, koordinasi usability testing (3 responden), serta perekaman video demonstrasi dan pengumpulan bukti transaksi Sepolia |
+
+> **Catatan:** Pembagian peran di atas mencerminkan penyesuaian internal tim selama tahap pengembangan dan integrasi sistem agar selaras dengan Log Kontribusi Kerja Individu.
 
 ---
 
 ## 📄 Lisensi
 
-Proyek ini dibuat untuk keperluan tugas kuliah. Silakan gunakan dan modifikasi dengan menyertakan atribusi kepada tim Sortify.
+Hak Cipta © 2026 Tim Sortify (Kelompok 6 — D4 Teknik Informatika Multimedia, Politeknik Negeri Samarinda).  
+Repositori ini disusun untuk keperluan proyek akhir dan audit penilaian akademik. Penggunaan, distribusi, atau publikasi terbuka memerlukan persetujuan seluruh anggota tim.
+
+---
+
+<p align="center">Tim Sortify (Kelompok 6) — Edukasi Pilah Sampah Berbasis AI & Blockchain</p>
